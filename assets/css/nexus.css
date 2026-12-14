@@ -48,7 +48,7 @@ body {
   background-attachment: fixed;
   background-clip: border-box;
   background-color: rgba(220, 185, 130, 1);
-  background-image: url("../img/instruments/studio1.jpg");
+  background-image: url("../img/studio/studio_edited.jpg");
   background-origin: padding-box;
   background-position: 50% 0%;
   background-repeat: no-repeat;
@@ -851,7 +851,8 @@ h1.logo-text a {
 #hornav ul > li > span:active,
 #hornav ul > li > a.current,
 #hornav ul > li > span.current {
-  background: none;
+  background: rgba(110, 92, 65, 0.8);
+  color: #ffffff;
 }
 /* Dropdown Menu */
 #hornav ul ul {
@@ -906,6 +907,7 @@ h1.logo-text a {
 #hornav ul ul li a:hover {
   text-decoration: none;
   background-color: rgba(90, 72, 45, 0.5);
+  color: #ffffff !important;
 }
 #hornav ul ul li:hover a {
   text-decoration: none;
